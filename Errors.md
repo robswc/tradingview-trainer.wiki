@@ -1,4 +1,4 @@
-# Error: Message: session not created: Chrome version must be between xx and xx
+# Message: session not created: Chrome version must be between xx and xx
 
 This is a common error that occurs when the chromedriver.exe and the chrome web browser are on different versions.  This can be fixed by downloading the corresponding chromedriver.exe.
 
