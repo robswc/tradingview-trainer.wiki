@@ -9,13 +9,13 @@ tv-trainer is a program written by me! @robswc, I made it after realizing, after
 
 Here are just a few subjects to get you started.
 
-## [Executable Installation](https://github.com/Robswc/tradingview-trainer/wiki/Executable-Installation)
+### [Executable Installation](https://github.com/Robswc/tradingview-trainer/wiki/Executable-Installation)
 
-## [Python Installation](https://github.com/Robswc/tradingview-trainer/wiki/Python-Installation)
+### [Python Installation](https://github.com/Robswc/tradingview-trainer/wiki/Python-Installation)
 
-## [How to place orders](https://github.com/Robswc/tradingview-trainer/wiki/Orders)
+### [How to place orders](https://github.com/Robswc/tradingview-trainer/wiki/Orders)
 
-## [Common errors and how to fix them](https://github.com/Robswc/tradingview-trainer/wiki/Errors)
+### [Common errors and how to fix them](https://github.com/Robswc/tradingview-trainer/wiki/Errors)
 
 
 
